@@ -1,0 +1,1 @@
+Archivo Pl PROLOG parejas
